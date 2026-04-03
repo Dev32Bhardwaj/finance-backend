@@ -73,7 +73,7 @@ This project is a backend system for managing financial records with role-based 
 ### 1. Clone repo
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Dev32Bhardwaj/finance-backend.git
 cd finance-backend
 ```
 
